@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corretto - Qode Interactive</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/image.png" alt="Corretto Logo">
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html#mocha">MOCHA</a></li>
+                            <li><a href="index.html#espresso">ESPRESSO</a></li>
+                            <li><a href="index.html#robusta">ROBUSTA</a></li>
+                            <li><a href="index.html#landing">LANDING</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="index.html#pages">Pages</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html#about-us">ABOUT US</a></li>
+                            <li><a href="index.html#about-me">ABOUT ME</a></li>
+                            <li><a href="index.html#our-team">OUR TEAM</a></li>
+                            <li><a href="index.html#what-we-offer">WHAT WE OFFER</a></li>
+                            <li><a href="index.html#our-menu">OUR MENU</a></li>
+                            <li><a href="index.html#location">LOCATION</a></li>
+                            <li><a href="index.html#contact-us">CONTACT US</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="portfolio.html">Portfolio</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="portfolio.html">Option A</a></li>
+                            <li><a href="portfolio.html">Option B</a></li>
+                            <li><a href="portfolio.html">Option C</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="blog.html">Blog</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="blog.html#option-a">Option A</a></li>
+                            <li><a href="blog.html#option-b">Option B</a></li>
+                            <li><a href="blog.html#option-c">Option C</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="shop.html">Shop</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="account.html">Account</a></li>
+                            <li><a href="cart.html">Cart</a></li>
+                            <li><a href="shop.html#option-c">Option C</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="elements.html">Elements</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="elements.html#option-a">Option A</a></li>
+                            <li><a href="elements.html#option-b">Option B</a></li>
+                            <li><a href="elements.html#option-c">Option C</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#" class="cart-icon"><i class="fas fa-shopping-bag"></i></a>
+                <a href="#"><i class="fas fa-bars"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Product List</h1>
+                <img src="https://corretto.qodeinteractive.com/wp-content/uploads/2018/04/title-separator.png" alt="Divider" class="divider">
+            </div>
+        </div>
+    </section>
+
+    <!-- Breadcrumbs -->
+    <section class="breadcrumbs">
+        <div class="container">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><span>Coffee</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Product List Section -->
+    <section class="product-list-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Products</h2>
+                <p>Browse our selection of premium coffee beans, equipment, and accessories</p>
+            </div>
+
+            <!-- Filters -->
+            <div class="product-filters">
+                <div class="filter-group">
+                    <label for="category">Category:</label>
+                    <select id="category">
+                        <option value="all">All Categories</option>
+                        <option value="coffee">Coffee Beans</option>
+                        <option value="equipment">Equipment</option>
+                        <option value="accessories">Accessories</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="sort">Sort by:</label>
+                    <select id="sort">
+                        <option value="default">Default</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="popular">Most Popular</option>
+                        <option value="rating">Highest Rating</option>
+                    </select>
+                </div>
+                <div class="view-options">
+                    <button class="active" data-view="grid"><i class="fas fa-th"></i></button>
+                    <button data-view="list"><i class="fas fa-list"></i></button>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-product-id="1">
+                    <span class="product-badge">Sale</span>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515442261605-65987783cb6a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Ethiopian Yirgacheffe">
+                        <div class="product-actions">
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                            <button><i class="fas fa-heart"></i></button>
+                            <button><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Coffee Beans</span>
+                        <h3 class="product-title"><a href="#">Ethiopian Yirgacheffe</a></h3>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">$14.99</span>
+                                <span class="old-price">$18.99</span>
+                            </div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-product-id="2">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Colombian Supremo">
+                        <div class="product-actions">
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                            <button><i class="fas fa-heart"></i></button>
+                            <button><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Coffee Beans</span>
+                        <h3 class="product-title"><a href="#">Colombian Supremo</a></h3>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">$12.99</span>
+                            </div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-product-id="3">
+                    <span class="product-badge">New</span>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1524350876685-274059332603?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="French Press">
+                        <div class="product-actions">
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                            <button><i class="fas fa-heart"></i></button>
+                            <button><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Equipment</span>
+                        <h3 class="product-title"><a href="#">Premium French Press</a></h3>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">$29.99</span>
+                            </div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-product-id="4">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Guatemalan Antigua">
+                        <div class="product-actions">
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                            <button><i class="fas fa-heart"></i></button>
+                            <button><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Coffee Beans</span>
+                        <h3 class="product-title"><a href="#">Guatemalan Antigua</a></h3>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">$16.99</span>
+                            </div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-product-id="5">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1580637250481-b78db3e6f84b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Ceramic Coffee Mug">
+                        <div class="product-actions">
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                            <button><i class="fas fa-heart"></i></button>
+                            <button><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3 class="product-title"><a href="#">Ceramic Coffee Mug</a></h3>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">$19.99</span>
+                            </div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-product-id="6">
+                    <span class="product-badge">-20%</span>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Espresso Machine">
+                        <div class="product-actions">
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                            <button><i class="fas fa-heart"></i></button>
+                            <button><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Equipment</span>
+                        <h3 class="product-title"><a href="#">Professional Espresso Machine</a></h3>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">$299.99</span>
+                                <span class="old-price">$374.99</span>
+                            </div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-product-id="7">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Brazilian Santos">
+                        <div class="product-actions">
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                            <button><i class="fas fa-heart"></i></button>
+                            <button><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Coffee Beans</span>
+                        <h3 class="product-title"><a href="#">Brazilian Santos</a></h3>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">$13.99</span>
+                            </div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" data-product-id="8">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1580637250481-b78db3e6f84b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Coffee Grinder">
+                        <div class="product-actions">
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                            <button><i class="fas fa-heart"></i></button>
+                            <button><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Equipment</span>
+                        <h3 class="product-title"><a href="#">Burr Coffee Grinder</a></h3>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">$89.99</span>
+                            </div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-left"></i></a></li>
+                    <li><a href="#" class="active">1</a></li>
+                    <li><a href="#">2</a></li>
+                    <li><a href="#">3</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be dynamically added here -->
+        </div>
+        <div class="cart-total">
+            <span>Total:</span>
+            <span id="cart-total">$0.00</span>
+        </div>
+        <button class="checkout-btn">Checkout</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/logo-footer-sidearea.png" alt="Corretto Logo">
+                    <p class="card-text mb-3" style="font-size: 0.9rem; line-height: 1.6;">
+                        “Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor <br>
+                        incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, <br>
+                        nostrud exercitation ullamco laboris.”
+                    </p>
+                    <p>STORES</p>
+                    <p>Dunsmuir Ave, Los Angeles, CA 90036, USA</p>
+                    <p>Atkins Ave, Brooklyn, NY 11208, USA</p>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>News As Fresh As Our Coffee</h3>
+                    <form>
+                        <input type="email" placeholder="Your E-Mail Address...">
+                        <button type="submit"><i class="fas fa-envelope"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-left">
+                <p>© 2018 Qode Interactive, All Rights Reserved</p>
+            </div>
+            <div class="footer-center">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Shop</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="socialIcons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-tumblr"></i></a>
+                <a href="#"><i class="fab fa-vimeo"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    </body>
+</html>
